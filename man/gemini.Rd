@@ -4,7 +4,7 @@
 \alias{gemini}
 \title{Submit a prompt to gemini}
 \usage{
-gemini(prompt, model = "2.5-flash", image)
+gemini(prompt, model = "3.5-flash-lite", image)
 }
 \arguments{
 \item{prompt}{Text prompt}

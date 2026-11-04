@@ -10,7 +10,7 @@
 #' \dontrun{
 #' gemini("Qual a capital de Portugal?")
 #' }
-gemini = function(prompt,model="2.5-flash",image) {
+gemini = function(prompt,model="3.5-flash-lite",image) {
   message("Calling gemini ",model,": ", prompt )
 
   # gemini.R::setAPI(Sys.getenv("GEMINI_API_KEY"))
