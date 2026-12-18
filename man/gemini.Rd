@@ -4,7 +4,7 @@
 \alias{gemini}
 \title{Submit a prompt to gemini}
 \usage{
-gemini(prompt, model = "3.5-flash-lite", image)
+gemini(prompt, model = "3.5-flash-lite", image, verbose = FALSE)
 }
 \arguments{
 \item{prompt}{Text prompt}
@@ -12,6 +12,8 @@ gemini(prompt, model = "3.5-flash-lite", image)
 \item{model}{Optional Gemini model name}
 
 \item{image}{Optional image file}
+
+\item{verbose}{Optional verbose output}
 }
 \description{
 Submit a prompt to gemini

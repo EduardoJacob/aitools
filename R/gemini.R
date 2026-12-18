@@ -3,6 +3,7 @@
 #' @param prompt Text prompt
 #' @param model Optional Gemini model name
 #' @param image Optional image file
+#' @param verbose Optional verbose output
 #'
 #' @export
 #'
@@ -10,8 +11,12 @@
 #' \dontrun{
 #' gemini("Qual a capital de Portugal?")
 #' }
-gemini = function(prompt,model="3.5-flash-lite",image) {
-  message("Calling gemini ",model,": ", prompt )
+gemini = function(prompt,model="3.5-flash-lite",image,verbose=FALSE) {
+  if ( verbose ) {
+    message("Calling gemini ",model,": ", prompt )
+  } else {
+    message("Calling gemini ",model)
+  }
 
   # gemini.R::setAPI(Sys.getenv("GEMINI_API_KEY"))
   if ( Sys.getenv("GEMINI_API_KEY") == "") {
