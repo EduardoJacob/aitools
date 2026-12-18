@@ -4,7 +4,7 @@
 \alias{lmstudio}
 \title{Submit a prompt to local LM Studio LLM}
 \usage{
-lmstudio(prompt, model, image)
+lmstudio(prompt, model, image, verbose = FALSE)
 }
 \arguments{
 \item{prompt}{Text prompt}
@@ -12,6 +12,8 @@ lmstudio(prompt, model, image)
 \item{model}{Optional LM Studio model name}
 
 \item{image}{Optional image file}
+
+\item{verbose}{Logical, if TRUE prints additional information}
 }
 \description{
 Submit a prompt to local LM Studio LLM

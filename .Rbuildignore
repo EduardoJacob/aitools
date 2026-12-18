@@ -1,8 +1,9 @@
 ^.*\.Rproj$
 ^\.Rproj\.user$
 ^\.positai$
-^\.claude$
 ^README\.Rmd$
-^SETUP\.R$
-^StartLMstudio\.ps1$
 ^images$
+^markdown$
+^prompts$
+^scripts$
+^powershell$

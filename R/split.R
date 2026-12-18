@@ -2,7 +2,7 @@
 #'
 #' @param df Dataframe
 #' @param label Target variable
-#' @param p Proportion for Train dataframe
+#' @param p Proportion for Train Dataframe
 #'
 #' @export
 #'

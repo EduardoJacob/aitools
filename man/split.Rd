@@ -11,7 +11,7 @@ split(df, label, p)
 
 \item{label}{Target variable}
 
-\item{p}{Proportion for Train dataframe}
+\item{p}{Proportion for Train Dataframe}
 }
 \description{
 Split dataframe into Train and Test dataframes, returning a list with both dataframes.

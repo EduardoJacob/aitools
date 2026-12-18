@@ -3,6 +3,7 @@
 #' @param prompt Text prompt
 #' @param model Optional LM Studio model name
 #' @param image Optional image file
+#' @param verbose Logical, if TRUE prints additional information
 #'
 #' @export
 #'
@@ -10,7 +11,7 @@
 #' \dontrun{
 #' lmstudio("Qual a capital de Portugal?")
 #' }
-lmstudio = function(prompt,model,image) {
+lmstudio = function(prompt,model,image,verbose=FALSE) {
   if ( missing(model) ) {
     models = ellmer::models_lmstudio()
     model = models[1,]
@@ -21,7 +22,13 @@ lmstudio = function(prompt,model,image) {
   if ( missing(prompt) ) {
     shinychat::chat_app(CHAT)
   } else {
-    message("Calling LM Studio ",model,": ", prompt )
+
+    if ( verbose ) {
+      message("Calling LM Studio ",model,": ", prompt )
+    } else {
+      message("Calling LM Studio ",model)
+    }
+
     start_time = Sys.time()
 
     if ( missing(image) ) {

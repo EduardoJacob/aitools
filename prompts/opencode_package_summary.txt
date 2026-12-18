@@ -1,0 +1,4 @@
+1. Analyze all the functions in the folder 'R'
+2. Create a summary of my R Package in English.
+3. The summary should be in markdown format and saved in a file called 'opencode_package_summary.md' in the "markdown" subfolder.
+4. If 'opencode_package_summary.md' already exists, you can overwrite it.

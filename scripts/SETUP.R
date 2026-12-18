@@ -1,12 +1,14 @@
 
-# if exists ".Rbuildignore", then add current file to it
-if (file.exists(".Rbuildignore")) {
-  current_file = basename( rstudioapi::getSourceEditorContext()$path )
-  usethis::use_build_ignore(current_file)
-  usethis::use_build_ignore("StartLMstudio.ps1")
-  usethis::use_build_ignore("images")
+minifunctions::sourcefolder("R")
 
-}
+# if exists ".Rbuildignore", then add current file to it
+# if (file.exists(".Rbuildignore")) {
+#   current_file = basename( rstudioapi::getSourceEditorContext()$path )
+#   usethis::use_build_ignore(current_file)
+#   usethis::use_build_ignore("StartLMstudio.ps1")
+#   usethis::use_build_ignore("images")
+#
+# }
 
 # No caso de falhar o "Package Check" com Codoc mismatches from Rd file
 # devtools::document()
@@ -27,15 +29,6 @@ usethis::use_roxygen_md()
 devtools::document()
 
 usethis::browse_github()
-
-
-# Start LM Studio if needed
-terminal_id = rstudiotools::terminal(".\\StartLMstudio.ps1",caption="LM Studio")
-# Start Claude Code if needed
-# rstudiotools::terminal("claude --model qwen/qwen3.5-9b", terminal_id = terminal_id)
-
-# prompt = "Review the project and update claude.md to reflect the current architecture and recent changes."
-# rstudiotools::terminal(prompt, terminal_id = terminal_id)
 
 # 1. Load all functions in your /R directory into the environment package:rstudiotools
 # devtools::load_all()
